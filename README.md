@@ -4,8 +4,8 @@
 
 ## Student Details
 
-- **Name:** Your Name
-- **USN:** Your USN
+- **Name:** Vijayalakshmi A
+- **USN:** 4BZ25CS192
 - **Department:** Computer Science and Engineering
 - **Subject:** Data Structures and Applications
 
