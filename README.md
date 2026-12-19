@@ -52,4 +52,4 @@ This repository contains 28 C programs from two assignments.
 
 ## Submitted To
 
-**Lecturer's Name:** Your Lecturer's Name
+**Lecturer's Name:** Dr. M S Abdul Razak 
